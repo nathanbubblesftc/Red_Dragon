@@ -23,9 +23,6 @@ The project explores mechanical design, CAD modelling,
 
 
 ## Bill of Materials
-Component,Quantity,Source / Link
-M3/M4 flat-head screws and nuts,"1 mixed pack, 500 pieces total",Unknown
-2-56 button-head screws,"1 pack, 100 pieces",Unknown
 | **Component**                      | **Quantity**                   | **Source / Link**                                                                                                                                                 |
 | ---------------------------------- | ------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Microzone 6C6 receiver (MC6C)      | 1                              | [Microzone](http://www.microzone.cn/en)                                                                                                                           |
